@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title">
+  <title id="title">Historisk bruksmiljö med ett varmt lyktsken</title>
+  <rect width="720" height="480" rx="28" fill="#ead9c5"/>
+  <circle cx="566" cy="99" r="43" fill="#c18d63" opacity=".8"/>
+  <path d="M0 310c121-57 234-46 350-7s235 41 370-22v199H0Z" fill="#7e8b70"/>
+  <path d="M94 180h345l35 45v174H94z" fill="#854d37"/>
+  <path d="M94 180h345v22H94z" fill="#62432f"/>
+  <path d="M143 142h42v38h-42zm229-53h46v91h-46z" fill="#62432f"/>
+  <path d="M151 232h54v77h-54zm91 0h54v77h-54zm91 0h54v77h-54z" fill="#d5aa80"/>
+  <path d="M151 324h54v75h-54zm91 0h54v75h-54zm91 0h54v75h-54z" fill="#6a4635"/>
+  <g fill="#43594a">
+    <path d="m510 360 35-96 35 96h-20l15 27h-60l15-27Z"/>
+    <path d="m566 374 25-68 25 68h-15l11 20h-42l11-20Z"/>
+  </g>
+  <path d="M0 420c129-14 239-14 357 2s233 17 363-2v60H0Z" fill="#f3e7d8"/>
+  <path d="M477 362h33v56h-33z" rx="7" fill="#62432f"/>
+  <path d="M484 356c0-17 19-17 19 0v7h-19z" fill="#62432f"/>
+  <circle cx="493" cy="385" r="12" fill="#e6b874"/>
+</svg>

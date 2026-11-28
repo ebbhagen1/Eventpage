@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title">
+  <title id="title">Tallskog och berg i ett stilla vinterlandskap</title>
+  <rect width="720" height="480" rx="28" fill="#e5e9dd"/>
+  <circle cx="535" cy="103" r="46" fill="#c18d63"/>
+  <path d="M0 246 144 111l109 112 99-92 148 140 99-84 121 103v190H0Z" fill="#a5ad98"/>
+  <path d="m253 223 99-92 91 86-34-9-57-52-54 57Z" fill="#f7f3ed"/>
+  <path d="M0 300c133-47 242-33 363 8s235 32 357-13v185H0Z" fill="#71806b"/>
+  <path d="M0 366c131-37 250-19 362 17s232 27 358-14v111H0Z" fill="#43594a"/>
+  <g fill="#334638">
+    <path d="m54 393 27-74 27 74H91l13 23H58l13-23Z"/>
+    <path d="m124 379 31-86 31 86h-18l14 25h-54l14-25Z"/>
+    <path d="m547 396 28-77 28 77h-17l13 24h-55l13-24Z"/>
+    <path d="m613 375 33-92 33 92h-19l15 27h-58l15-27Z"/>
+  </g>
+  <path d="M0 446c150-14 255-6 360 12 131 22 230 9 360-10v32H0Z" fill="#f7f3ed"/>
+</svg>

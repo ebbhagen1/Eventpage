@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" role="img" aria-labelledby="title">
+  <title id="title">Sandalwoodfärgat landskap med skog och sjö</title>
+  <rect width="960" height="700" rx="34" fill="#ead9c5"/>
+  <circle cx="708" cy="172" r="76" fill="#c18d63"/>
+  <path d="M0 365 178 203l138 133 176-202 212 224 112-110 144 128v224H0Z" fill="#8f9a7d"/>
+  <path d="m0 432 211-180 162 150 178-136 208 173 110-117 91 91v287H0Z" fill="#62745d"/>
+  <path d="M0 484c120-38 225-27 329 16s224 44 330-6 202-71 301-19v225H0Z" fill="#43594a"/>
+  <path d="M0 535c157-35 297-18 431 27s298 38 529-20v158H0Z" fill="#d0a47d"/>
+  <path d="M0 594c127-23 236-16 348 15s268 26 383-4 169-27 229-17v112H0Z" fill="#f3e7d8"/>
+  <g fill="#334638">
+    <path d="m96 489 38-105 38 105h-22l17 30h-66l17-30Z"/>
+    <path d="m173 510 27-75 28 75h-16l13 22h-49l13-22Z"/>
+    <path d="m805 481 42-119 43 119h-25l18 33h-72l18-33Z"/>
+    <path d="m742 512 29-82 29 82h-17l14 24h-52l14-24Z"/>
+  </g>
+  <path d="M74 623c170-34 316-27 462 1 124 24 245 22 357-5" fill="none" stroke="#fff9f0" stroke-linecap="round" stroke-width="5" opacity=".8"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title">
+  <title id="title">Modernt kulturhus i trä vid skogsklädda kullar</title>
+  <rect width="720" height="480" rx="28" fill="#e8dccb"/>
+  <circle cx="558" cy="98" r="48" fill="#c18d63"/>
+  <path d="M0 248 145 121l109 98 105-113 159 154 86-73 116 77v216H0Z" fill="#9ca58c"/>
+  <path d="M0 299c116-48 210-42 321 0s223 37 399-16v197H0Z" fill="#62745d"/>
+  <g fill="#43594a">
+    <path d="m61 298 27-74 27 74H99l13 23H63l13-23Z"/>
+    <path d="m626 301 29-80 29 80h-17l14 25h-52l14-25Z"/>
+  </g>
+  <path d="m185 267 176-84 177 84v34H185z" fill="#62432f"/>
+  <path d="M215 294h291v143H215z" fill="#b58a65"/>
+  <path d="M244 315h42v122h-42zm70 0h42v122h-42zm70 0h42v122h-42zm70 0h22v122h-22z" fill="#f3e7d8"/>
+  <path d="M202 294h317v16H202z" fill="#854d37"/>
+  <path d="M185 437h348" stroke="#43594a" stroke-linecap="round" stroke-width="9"/>
+  <path d="M218 451h280" stroke="#b58a65" stroke-linecap="round" stroke-width="5"/>
+</svg>

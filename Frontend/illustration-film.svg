@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title">
+  <title id="title">Filmvisning i ett varmt upplyst rum</title>
+  <rect width="720" height="480" rx="28" fill="#ead9c5"/>
+  <circle cx="570" cy="105" r="50" fill="#c18d63" opacity=".75"/>
+  <path d="M0 0h150v480H0zM570 0h150v480H570z" fill="#854d37" opacity=".2"/>
+  <rect x="176" y="58" width="368" height="230" rx="14" fill="#43594a"/>
+  <rect x="195" y="77" width="330" height="191" rx="6" fill="#b58a65"/>
+  <circle cx="425" cy="128" r="36" fill="#f2dfc8"/>
+  <path d="m195 228 104-89 70 61 66-45 90 83v30H195Z" fill="#62745d"/>
+  <path d="M195 230c75-31 137-25 202 2s88 21 128-7v43H195Z" fill="#334638"/>
+  <path d="M345 288h30v47h-30z" fill="#43594a"/>
+  <path d="M287 336h146v18H287z" rx="9" fill="#43594a"/>
+  <g fill="#62432f">
+    <path d="M116 409h114l-9-67h-96z"/>
+    <path d="M290 409h114l-9-67h-96z"/>
+    <path d="M464 409h114l-9-67h-96z"/>
+  </g>
+  <g fill="#b58a65">
+    <circle cx="173" cy="335" r="20"/>
+    <circle cx="347" cy="335" r="20"/>
+    <circle cx="521" cy="335" r="20"/>
+  </g>
+  <path d="M85 435h550" stroke="#f7f3ed" stroke-linecap="round" stroke-width="5" opacity=".7"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title">
+  <title id="title">Människor möts runt ett bord i ett varmt rum</title>
+  <rect width="720" height="520" rx="30" fill="#ead9c5"/>
+  <circle cx="552" cy="128" r="64" fill="#c18d63" opacity=".8"/>
+  <path d="M74 76h572v307H74z" fill="#f7f3ed" opacity=".65"/>
+  <path d="M105 349c62-75 146-112 255-112s194 37 255 112v34H105z" fill="#43594a"/>
+  <path d="M200 325c45-34 99-51 160-51s115 17 160 51v63H200z" fill="#b58a65"/>
+  <ellipse cx="360" cy="328" rx="156" ry="37" fill="#62432f"/>
+  <path d="M225 348v86m270-86v86" stroke="#62432f" stroke-linecap="round" stroke-width="18"/>
+  <g fill="#854d37">
+    <circle cx="230" cy="220" r="29"/>
+    <circle cx="360" cy="190" r="31"/>
+    <circle cx="491" cy="220" r="29"/>
+  </g>
+  <g fill="#62745d">
+    <path d="M183 302c0-44 20-67 47-67s47 23 47 67z"/>
+    <path d="M302 280c0-50 24-76 58-76s58 26 58 76z"/>
+    <path d="M444 302c0-44 20-67 47-67s47 23 47 67z"/>
+  </g>
+  <g fill="#f2dfc8">
+    <circle cx="345" cy="326" r="10"/>
+    <circle cx="375" cy="326" r="10"/>
+  </g>
+  <path d="M0 451c116-23 231-20 354 8s241 27 366 0v61H0Z" fill="#d0a47d"/>
+</svg>
